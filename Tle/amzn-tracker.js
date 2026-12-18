@@ -1,13 +1,9 @@
-// amzn-tracker.js
-// ติดตั้ง:  npm install yahoo-finance2
-// ใน package.json ใส่  "type": "module"  (หรือเปลี่ยนนามสกุลไฟล์เป็น .mjs)
-// รัน:      node amzn-tracker.js
+
 
 import YahooFinance from "yahoo-finance2";
 import { fileURLToPath } from "node:url";
 
-// yahoo-finance2 v3 ต้องสร้าง instance ก่อน
-// (ถ้าใช้ v2 ให้เปลี่ยนเป็น: import yahooFinance from "yahoo-finance2";)
+
 const yahooFinance = new YahooFinance();
 
 const SYMBOL = "AMZN";
