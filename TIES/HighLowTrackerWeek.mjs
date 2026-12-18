@@ -1,4 +1,4 @@
-// Run.mjs
+// HighLowTrackerWeek.mjs
 // ดึงราคาหุ้นรายสัปดาห์จาก Yahoo Finance ดูตามเดือน/สัปดาห์ได้ และบันทึกเป็น CSV + JSON
 //
 // วิธีใช้:
