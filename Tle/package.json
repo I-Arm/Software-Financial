@@ -1,0 +1,13 @@
+{
+  "name": "amzn-tracker",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "cli": "node amzn-tracker.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "yahoo-finance2": "^3.0.0"
+  }
+}
