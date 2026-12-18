@@ -1,6 +1,3 @@
-// server.js — เว็บเซิร์ฟเวอร์ + API สำหรับติดตามหุ้น AMZN
-// รัน: npm start  แล้วเปิด http://localhost:3000
-
 import express from "express";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
@@ -16,10 +13,9 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 const SYMBOL = "AMZN";
 
-// เสิร์ฟหน้าเว็บจากโฟลเดอร์ public
 app.use(express.static(path.join(__dirname, "public")));
 
-// ตัวช่วยจัดการ error ของ async route
+
 const wrap = (fn) => (req, res) =>
   fn(req, res).catch((err) => {
     console.error(err);
