@@ -1,0 +1,14 @@
+{
+  "name": "stock-backtest",
+  "version": "1.2.0",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node Backtest.mjs",
+    "demo": "node Backtest.mjs AMZN ma 20 50",
+    "breakout": "node Backtest.mjs AMZN breakout 20 10"
+  },
+  "optionalDependencies": {
+    "yahoo-finance2": "^3.0.0"
+  }
+}
